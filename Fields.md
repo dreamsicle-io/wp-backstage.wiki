@@ -226,6 +226,12 @@ array(
 )
 ```
 
+### Media Arguments
+
+- **type** `string` ― The [mime type](https://developer.mozilla.org/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types) that will be used to filter the media modal's results and enforce the selection of only those attachments with that mime type. The mime type base can also be used alone, ie: "image", "video", "audio", "application", etc. Note that this must be one of of the [allowed mime types](https://developer.wordpress.org/reference/hooks/mime_types) in WordPress.
+- **multiple** `bool` ― Whether selection of multiple attachments is allowed or not.
+- **attach** `bool` ― Whether the attachment is actually attached relationally to the post or not. Note that this is only relevant on post type components and the attachment will only attach to the post if the attachment does not already have a relationship with another post. Either way, the value will be stored in the custom meta field.
+
 ## Date
 
 ```php

@@ -51,7 +51,7 @@ WP_Backstage_Post_Type::add(
         'taxonomies'    => array( 'category', 'post_tag' ),
         'glance_item'   => true,
         'activity'      => true,
-	'supports'        => array(
+	'supports'      => array(
 		'title',
 		'slug',
 		'author',

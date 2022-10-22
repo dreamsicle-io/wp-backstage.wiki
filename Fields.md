@@ -250,7 +250,8 @@ array(
     'description' => __( 'Please select a color.', 'wp_backstage_examples' ),
     'has_column'  => true,
     'args'        => array(
-        'palettes' => true,
+        'palettes' => array( '#ffffff', '#000000', '#67b0ff', '#ff9900' ),
+        'mode' => 'hsl',
     ),
 )
 ```

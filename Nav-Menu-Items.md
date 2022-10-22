@@ -1,0 +1,1 @@
+WP Backstage can extend navigation menu items with deeply integrated custom fields.

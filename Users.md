@@ -1,5 +1,7 @@
 WP Backstage can extend users with deeply integrated custom fields.
 
+## Modify
+
 ```php
 WP_Backstage_User::modify(
     array(

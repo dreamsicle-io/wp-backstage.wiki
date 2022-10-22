@@ -31,7 +31,7 @@ The repository comes with a `pre-commit` hook, found in the root of the project,
 
 ### Bumping the version
 
-The version needs to be updated manually, both in the README.md file, and the php file comment at the top of the main `wp-backstage.php` file. 
+The version needs to be updated manually, both in the `README.md` file, and the php file comment at the top of the main `wp-backstage.php` file. 
 
 ### Install dependencies
 

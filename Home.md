@@ -6,6 +6,33 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ## Development
 
+This plugin uses [Composer](https://getcomposer.org) to manage dependencies and development scripting, and [Git](https://git-scm.com) for version control. Several Composer scripts and Git hooks are included in order to make development easier. It is recommended to use [Microsoft Visual Studio Code (VSCode](https://code.visualstudio.com) as an IDE as there are also recommended plugins and settings that are bundled with this package that will allow for PHP Intellisense, live linting and live fixing of code when developing WP Backstage.
+
+### Requirements
+
+- PHP `7.4+`
+- Git `2.29+`
+- Composer `2.4+`
+
+### Setting Up Development
+
+- Spin up a local WordPress environment using [Local by Flywheel](https://www.localwp.com).
+- Clone the plugin's repository to the WordPress install's plugins directory at `wp-content/plugins`. 
+- Navigate to the "Plugins" screen in the WordPress admin dashboard.
+- Locate WP Backstage in the plugins list and click "Activate" to activate the plugin.
+
+> **Note**: Though the plugin attempts to flush the WordPress rewrite rules on activation and deactivation, it is good practice to flush the rewrite rules manually by navigating to the permalink settings page at "Settings -> Permalinks" and clicking "Save".
+
+### Git Hooks
+
+The repository comes with a `pre-commit` hook, found in the root of the project, that runs a build and adds the output to the commit automatically. This means that the developer rarely, if ever, needs to run a build. The developer can just write, and commit, ensuring that the translation file and generated API reference will always be in sync with the committed code.
+
+>**Note**: WP Backstage keeps the git hook scripts in the root of the project. When making changes to the `pre-commit` file, it is necessary to use the [`update-hooks`](#update-git-hooks) script to actually install them into the `.git/hooks` directory. This is done automatically upon installing or updating dependencies with Composer.
+
+### Bumping the version
+
+The version needs to be updated manually, both in the README.md file, and the php file comment at the top of the main `wp-backstage.php` file. 
+
 ### Install dependencies
 
 After installing or updating, Composer will run the `update-hooks` script which will install Git hooks like `pre-commit`.

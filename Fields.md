@@ -1,5 +1,20 @@
 WP Backstage can render several custom fields, all of which are available to all components and can be managed using the same normalized API.
 
+## Arguments
+
+- **type** `text|textarea|url|email|tel|number|checkbox|checkbox_set|radio|select|media|date|time|color|address|code|editor` ― The field's type. This will determine how the field is rendered in the form, how the value is displayed in the column, and how the value is sanitized.
+- **name** `string` ― The field's name. This will be used as the the field's identifier, key and input name.
+- **label** `string` ― The field's label.
+- **description** `string` ― The field's description.
+- **has_column** `bool` ― Whether the field has a column or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
+- **is_sortable** `bool` ― Whether the field's column is sortable or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
+- **options** `array` ― An array of options. This only applies to enumerated field types such as "select", "radio", and "checkbox_set".
+    - **value** `string` ― The option's value.
+    - **label** `string` ― The option's label.
+    - **disabled** `bool` ― Whether the option is disabled or not.
+- **input_attrs** `array` ― An array of "name: string => value: mixed" pairs that will be applied to the form input itself.
+- **args** `array` ― An array of "key: string => value: mixed" pairs that will be used as the extra arguments for the field that control more advanced functionality. The accepted arguments are different for each field type.
+
 ## Text
 
 ```php

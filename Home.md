@@ -40,6 +40,8 @@ The version needs to be updated manually, both in the `README.md` file, and the 
 
 ## Development Commands
 
+The following is a list of all development commands available to be run with Composer. In most cases, these will be run for the developer in the normal course of development by using Composer and Git hooks.
+
 ### Install dependencies
 
 After installing or updating, Composer will run the [`update-hooks`](#update-git-hooks) script which will install Git hooks like `pre-commit`.

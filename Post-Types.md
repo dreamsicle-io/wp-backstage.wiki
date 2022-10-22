@@ -2,22 +2,22 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
 
 ## Arguments
 
-- **menu_name**: `string` ― The post type's menu name as displayed in the admin menu. If omitted, this will default to the `plural_name` argument.
-- **singular_name**: `string` ― The post type's singular name.
-- **description**: `string` ― The post type's description.
-- **singular_base**: `string` ― The singular post type's URL base.
-- **archive_base**: `string` ― The post type's archive URL base.
-- **rest_base**: `string` ― The post type's REST API endpoint base. If omitted, this post type will be excluded from the REST API.
-- **taxonomies**: `array` ― The taxonomies that have a relationship to this post type.
-- **glance_item**: `bool` ― Whether this post type should be added to the "At a Glance" dashboard widget or not.
-- **activity**: `bool` ― Whether this post type should be added to the "Activity" dashboard widget or not.
-- **meta_boxes**: `array` ― An array of meta box arguments.
-    - **id**: `string` ― The meta box's ID.
-    - **title**: `string` ― The meta box's title.
-    - **description**: `string` ― The meta box's description.
-    - **context**: `normal|side|advanced` ― The meta box's default context (what meta box section of the post add/edit page this meta box should be added to).
-    - **priority**: `high|default|low` ― The meta box's priority (the order of the meta box in context).
-    - **fields**: `array` ― The meta box's fields.
+- **menu_name** `string` ― The post type's menu name as displayed in the admin menu. If omitted, this will default to the `plural_name` argument.
+- **singular_name** `string` ― The post type's singular name.
+- **description** `string` ― The post type's description.
+- **singular_base** `string` ― The singular post type's URL base.
+- **archive_base** `string` ― The post type's archive URL base.
+- **rest_base** `string` ― The post type's REST API endpoint base. If omitted, this post type will be excluded from the REST API.
+- **taxonomies** `array` ― The taxonomies that have a relationship to this post type.
+- **glance_item** `bool` ― Whether this post type should be added to the "At a Glance" dashboard widget or not.
+- **activity** `bool` ― Whether this post type should be added to the "Activity" dashboard widget or not.
+- **meta_boxes** `array` ― An array of meta box arguments.
+    - **id** `string` ― The meta box's ID.
+    - **title** `string` ― The meta box's title.
+    - **description** `string` ― The meta box's description.
+    - **context** `normal|side|advanced` ― The meta box's default context (what meta box section of the post add/edit page this meta box should be added to).
+    - **priority** `high|default|low` ― The meta box's priority (the order of the meta box in context).
+    - **fields** `array` ― The meta box's fields.
 
 ## Add
 

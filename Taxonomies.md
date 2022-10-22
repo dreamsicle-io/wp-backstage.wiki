@@ -1,5 +1,18 @@
 WP Backstage can create new custom post types with deeply integrated custom fields.
 
+## Arguments
+
+- **singular_name**: `string` ― The taxonomy's singular name.
+- **plural_name**: `string` ― The taxonomy's plural name.
+- **description**: `string` ― The taxonomy's description.
+- **public**: `bool` ― Whether the taxonomy is public or not.
+- **hierarchical**: `bool` ― Whether the taxonomy is hierarchical (like categories) or not (like tags).
+- **with_front**: `bool` ― Whether the taxonomy's archive URL is prefixed with the post permalink front as set in `Settings->Permalinks`.
+- **archive_base**: `string` ― The taxonomy archive's URL base.
+- **rest_base**: `string` ― The taxonomy's endpoint in the REST API. If omitted, this will disable the REST API for this taxonomy.
+- **post_types**: `array` ― The post type names that have a relationship to this taxonomy.
+- **fields**: `array` ― The taxonomy's fields.
+
 ## Add
 
 ```php

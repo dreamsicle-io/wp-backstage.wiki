@@ -4,4 +4,4 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 [Website](https://wpbackstage.dreamsicle.io) | [GitHub](https://github.com/dreamsicle-io/wp-backstage) | [Docs](https://github.com/dreamsicle-io/wp-backstage/wiki) | [Issues](https://github.com/dreamsicle-io/wp-backstage/issues) | [Reference](https://wpbackstage.dreamsicle.io/reference)
 
-Flavored by [Dreamsicle](https://www.dreamsicle.com)
+© Copyright 2018-2022 [Dreamsicle](https://www.dreamsicle.com). All Rights Reserved.

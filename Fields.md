@@ -1,1 +1,300 @@
 WP Backstage can render several custom fields, all of which are available to all components and can be managed using the same normalized API.
+
+## Text
+
+```php
+array(
+    'type'        => 'text',
+    'name'        => 'wp_backstage_text_field',
+    'label'       => __( 'Text', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter some text.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+)
+```
+
+## URL
+
+```php
+array(
+    'type'        => 'url',
+    'name'        => 'wp_backstage_url_field',
+    'label'       => __( 'URL', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter a valid URL.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+)
+```
+
+## Email
+
+```php
+array(
+    'type'        => 'email',
+    'name'        => 'wp_backstage_email_field',
+    'label'       => __( 'Email', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter a valid Email.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+)
+```
+
+## Telephone
+
+```php
+array(
+    'type'        => 'tel',
+    'name'        => 'wp_backstage_phone_field',
+    'label'       => __( 'Phone', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter a phone number.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+)
+```
+
+## Number
+
+```php
+array(
+    'type'        => 'number',
+    'name'        => 'wp_backstage_number_field',
+    'label'       => __( 'Number', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter a number from 0-100.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+    'input_attrs' => array(
+        'min'  => 0,
+        'max'  => 100,
+        'step' => 1,
+    ),
+),
+```
+
+## Checkbox
+
+```php
+array(
+    'type'        => 'checkbox',
+    'name'        => 'wp_backstage_checkbox_field',
+    'label'       => __( 'Checkbox', 'wp_backstage_examples' ),
+    'description' => __( 'Toggle the checkbox.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+)
+```
+
+## Text Area
+
+```php
+array(
+    'type'        => 'textarea',
+    'name'        => 'wp_backstage_textarea_field',
+    'label'       => __( 'Textarea', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter no more than 240 characters.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'input_attrs' => array(
+        'maxlength' => 240,
+    ),
+)
+```
+
+## Select
+
+```php
+array(
+    'type'        => 'select',
+    'name'        => 'wp_backstage_select_field',
+    'label'       => __( 'Select', 'wp_backstage_examples' ),
+    'description' => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+    'options'     => array(
+        array(
+            'value' => '',
+            'label' => __( '― Select an Option ―', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value' => 'option_1',
+            'label' => __( 'Option 1', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value' => 'option_2',
+            'label' => __( 'Option 2', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value'    => 'option_3',
+            'label'    => __( 'Option 3', 'wp_backstage_examples' ),
+            'disabled' => true,
+        ),
+        array(
+            'value' => 'option_4',
+            'label' => __( 'Option 4', 'wp_backstage_examples' ),
+        ),
+    ),
+)
+```
+
+## Radio
+
+```php
+array(
+    'type'        => 'radio',
+    'name'        => 'wp_backstage_radio_field',
+    'label'       => __( 'Radio', 'wp_backstage_examples' ),
+    'description' => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+    'options'     => array(
+        array(
+            'value' => 'option_1',
+            'label' => __( 'Option 1', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value' => 'option_2',
+            'label' => __( 'Option 2', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value'    => 'option_3',
+            'label'    => __( 'Option 3', 'wp_backstage_examples' ),
+            'disabled' => true,
+        ),
+        array(
+            'value' => 'option_4',
+            'label' => __( 'Option 4', 'wp_backstage_examples' ),
+        ),
+    ),
+)
+```
+
+## Checkbox Set
+
+```php
+array(
+    'type'        => 'checkbox_set',
+    'name'        => 'wp_backstage_checkbox_set_field',
+    'label'       => __( 'Checkbox Set', 'wp_backstage_examples' ),
+    'description' => __( 'Please select all that apply.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'options'     => array(
+        array(
+            'value' => 'option_1',
+            'label' => __( 'Option 1', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value' => 'option_2',
+            'label' => __( 'Option 2', 'wp_backstage_examples' ),
+        ),
+        array(
+            'value'    => 'option_3',
+            'label'    => __( 'Option 3', 'wp_backstage_examples' ),
+            'disabled' => true,
+        ),
+        array(
+            'value' => 'option_4',
+            'label' => __( 'Option 4', 'wp_backstage_examples' ),
+        ),
+    ),
+)
+```
+
+## Media
+
+```php
+array(
+    'type'        => 'media',
+    'name'        => 'wp_backstage_gallery_field',
+    'label'       => __( 'Gallery', 'wp_backstage_examples' ),
+    'description' => __( 'Please select or upload multiple images.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'args'        => array(
+        'type'     => 'image',
+        'multiple' => true,
+        'attach'   => true,
+    ),
+)
+```
+
+## Date
+
+```php
+array(
+    'type'        => 'date',
+    'name'        => 'wp_backstage_datepicker_field',
+    'label'       => __( 'Date', 'wp_backstage_examples' ),
+    'description' => __( 'Please select a date.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+    'args'        => array(
+        'format' => 'yy-mm-dd',
+    ),
+)
+```
+
+## Time
+
+```php
+array(
+    'type'        => 'time',
+    'name'        => 'wp_backstage_time_field',
+    'label'       => __( 'Time', 'wp_backstage_examples' ),
+    'description' => __( 'Please set a time.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'is_sortable' => true,
+)
+```
+
+## Color
+
+```php
+array(
+    'type'        => 'color',
+    'name'        => 'wp_backstage_color_field',
+    'label'       => __( 'Color', 'wp_backstage_examples' ),
+    'description' => __( 'Please select a color.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'args'        => array(
+        'palettes' => true,
+    ),
+)
+```
+
+## Code
+
+```php
+array(
+    'type'        => 'code',
+    'name'        => 'wp_backstage_html_field',
+    'label'       => __( 'Code (CSS)', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter some code.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'args'        => array(
+        'mime' => 'text/html',
+    ),
+)
+```
+
+## Editor
+
+```php
+array(
+    'type'        => 'editor',
+    'name'        => 'wp_backstage_editor_field',
+    'label'       => __( 'Editor', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter some content.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'args'        => array(
+        'media_buttons' => true,
+        'format_select' => true,
+        'kitchen_sink'  => true,
+    ),
+)
+```
+
+## Address
+
+```php
+array(
+    'type'        => 'address',
+    'name'        => 'wp_backstage_address_field',
+    'label'       => __( 'Address', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter an address.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+)
+```

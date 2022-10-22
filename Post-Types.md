@@ -33,6 +33,7 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
     - **description** `string` ― The meta box's description.
     - **context** `normal|side|advanced` ― The meta box's default context (what meta box section of the post add/edit page this meta box should be added to).
     - **priority** `high|default|low` ― The meta box's priority (the order of the meta box in context).
+    - **hidden** `bool` ― Whether the meta box is hidden by default or not. Each user can set the visibility of the meta box for themselves via the "Screen Options" panel at the top of the add/edit post type screens.
     - **fields** `array` ― The meta box's fields.
 
 ## Add

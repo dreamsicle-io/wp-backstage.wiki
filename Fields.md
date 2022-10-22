@@ -248,7 +248,7 @@ array(
 )
 ```
 
-## Date Arguments
+### Date Arguments
 
 - **format** `string` ― The [php date format](https://www.php.net/manual/datetime.format.php) that the value is saved as.
 
@@ -281,7 +281,7 @@ array(
 )
 ```
 
-## Color Arguments
+### Color Arguments
 
 - **palettes** `bool | array` ― Whether the predefined palettes should be used or not. Set custom palettes by providing an array of color strings.
 - **mode** `hsv | hsl` ― The color picker's mode. Setting "hsl" will render a photoshop-like experience, while "hsv" will render the default WordPress experience.
@@ -301,7 +301,7 @@ array(
 )
 ```
 
-## Code Arguments
+### Code Arguments
 
 - **mime** `string` ― The mime type that the code editor should use for syntax highlighting and linting. Common mime types include "text/html", "text/css", "text/javascript", etc.
 
@@ -322,7 +322,7 @@ array(
 )
 ```
 
-## Editor Arguments
+### Editor Arguments
 
 - **format_select** `bool` ― Whether the editor has a format selector (h1-h6, paragraph, etc.) or not.
 - **media_buttons** `bool` ― Whether the editor has the "Add Media" buttons or not. This adds for attachments to be added into the editor via the WordPress media modal.

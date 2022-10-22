@@ -22,7 +22,7 @@ WP_Backstage_Options::add(
                 'id'          => 'wp_backstage_options_extras',
                 'title'       => __( 'Extras', 'wp_backstage_examples' ),
                 'description' => __( 'These extra meta fields control further options. <a href="#">Example Link</a>', 'wp_backstage_examples' ),
-                'description' => array(),
+                'fields' => array(),
             ),
         ),
     )

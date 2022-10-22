@@ -14,7 +14,7 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
 - **taxonomies** `array` ― The taxonomies that have a relationship to this post type.
 - **glance_item** `bool` ― Whether this post type should be added to the "At a Glance" dashboard widget or not.
 - **activity** `bool` ― Whether this post type should be added to the "Activity" dashboard widget or not.
-- **capability_type** `page|post` ― Which capability type this post type should mimic. Use "page" to make managing this post type available to those users that can manage pages. Use "post" to make managing this post type available to those users that can manage posts.
+- **capability_type** `page | post` ― Which capability type this post type should mimic. Use "page" to make managing this post type available to those users that can manage pages. Use "post" to make managing this post type available to those users that can manage posts.
 - **supports** `array` ― An array of default feature keys that this post type supports.
     - **title** ― The "Title" field on the add/edit post type screens.
     - **slug** ― The "Slug" meta box on the add/edit post type screens.
@@ -31,8 +31,8 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
     - **id** `string` ― The meta box's ID.
     - **title** `string` ― The meta box's title.
     - **description** `string` ― The meta box's description.
-    - **context** `normal|side|advanced` ― The meta box's default context (what meta box section of the post add/edit page this meta box should be added to).
-    - **priority** `high|default|low` ― The meta box's priority (the order of the meta box in context).
+    - **context** `normal | side | advanced` ― The meta box's default context (what meta box section of the post add/edit page this meta box should be added to).
+    - **priority** `high | default | low` ― The meta box's priority (the order of the meta box in context).
     - **hidden** `bool` ― Whether the meta box is hidden by default or not. Each user can set the visibility of the meta box for themselves via the "Screen Options" panel at the top of the add/edit post type screens.
     - **fields** `array` ― The meta box's fields.
 

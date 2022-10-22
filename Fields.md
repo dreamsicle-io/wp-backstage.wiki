@@ -1,0 +1,1 @@
+WP Backstage can render several custom fields, all of which are available to all components and can be managed using the same normalized API.

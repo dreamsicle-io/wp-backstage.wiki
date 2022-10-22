@@ -4,6 +4,12 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ## Plugin Dependencies
 
+This plugin currently requires that the [Gutenberg Editor](https://wordpress.org/gutenberg) be disabled. To accomplish this in the cleanest possible way, two plugins should be installed.
+
+- [Classic Editor](https://wordpress.org/plugins/classic-editor) by [WordPress Contributors](https://profiles.wordpress.org/wordpressdotorg)
+- [Classic Widgets](https://wordpress.org/plugins/classic-widgets) by [WordPress Contributors](https://profiles.wordpress.org/wordpressdotorg)
+
+
 ## Development
 
 This plugin uses [Composer](https://getcomposer.org) to manage dependencies and development scripting, and [Git](https://git-scm.com) for version control. Several Composer scripts and Git hooks are included in order to make development easier. It is recommended to use [Microsoft Visual Studio Code (VSCode](https://code.visualstudio.com) as an IDE as there are also recommended plugins and settings that are bundled with this package that will allow for PHP Intellisense, live linting and live fixing of code when developing WP Backstage.

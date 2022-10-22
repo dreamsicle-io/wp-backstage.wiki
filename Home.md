@@ -35,7 +35,7 @@ The version needs to be updated manually, both in the README.md file, and the ph
 
 ### Install dependencies
 
-After installing or updating, Composer will run the `update-hooks` script which will install Git hooks like `pre-commit`.
+After installing or updating, Composer will run the [`update-hooks`](#update-git-hooks) script which will install Git hooks like `pre-commit`.
 
 ```shell
 composer install
@@ -43,7 +43,7 @@ composer install
 
 ### Run a build
 
-This will run both the `build-pot` and `build-docs` scripts.
+This will run both the [`build-pot`](#build-the-translation-file) and [`build-docs`](#build-the-api-reference) scripts.
 
 ```shell
 composer run build
@@ -67,7 +67,7 @@ composer run build-docs
 
 ### Clean build
 
-Runs the `clean-pot` and `clean-docs` scripts, removing all built files.
+Runs the [`clean-pot`](#clean-the-translation-file) and [`clean-docs`](#clean-the-api-reference) scripts, removing all built files.
 
 ```shell
 composer run clean
@@ -91,7 +91,7 @@ composer run clean-docs
 
 ### Update git hooks
 
-Install the Git hooks like `pre-commit` found in the root of the project to the `.git/hooks` directory. After making updates to the `pre-commit` hook file found in the root, run this command to install it. This allows for simpler management of the Git hook scripts. Runs the `remove-hooks` and `add-hooks` scripts.
+Install the Git hooks like `pre-commit` found in the root of the project to the `.git/hooks` directory. After making updates to the `pre-commit` hook file found in the root, run this command to install it. This allows for simpler management of the Git hook scripts. Runs the [`remove-hooks`](#remove-git-hooks) and [`add-hooks`](#add-git-hooks) scripts.
 
 ```shell
 composer run update-hooks
@@ -99,7 +99,7 @@ composer run update-hooks
 
 ### Add git hooks
 
-Add the Git hooks like `pre-commit` found in the root of the project to the `.git/hooks` directory. Typically, `composer run update` hooks should be used instead to install the Git hooks, as it will run the `remove-hooks` script to remove existing hooks before installing the new ones.
+Add the Git hooks like `pre-commit` found in the root of the project to the `.git/hooks` directory. Typically, the [`update-hooks`](#update-git-hooks) script should be used instead to install the Git hooks, as it will run the [`remove-hooks`](#remove-git-hooks) script to remove existing hooks before installing the new ones.
 
 ```shell
 composer run add-hooks
@@ -115,7 +115,7 @@ composer run remove-hooks
 
 ### Lint all code
 
-Runs the `lint-php` script.
+Runs the [`lint-php`](#lint-php-files) script.
 
 ```shell
 composer run lint
@@ -131,7 +131,7 @@ composer run lint-php
 
 ### Fix and format all code
 
-Runs the `fix-php` script.
+Runs the [`fix-php`](#fix-and-format-php-files) script.
 
 ```shell
 composer run fix

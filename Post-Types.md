@@ -51,6 +51,19 @@ WP_Backstage_Post_Type::add(
         'taxonomies'    => array( 'category', 'post_tag' ),
         'glance_item'   => true,
         'activity'      => true,
+	'supports'        => array(
+		'title',
+		'slug',
+		'author',
+		'editor',
+		'excerpt',
+		'thumbnail',
+		'comments',
+		'trackbacks',
+		'revisions',
+		'custom-fields',
+		'page-attributes',
+	),
         'meta_boxes'    => array(
             array(
                 'id'          => 'wp_backstage_post_fields',

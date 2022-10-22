@@ -2,11 +2,11 @@ WP Backstage can extend users with deeply integrated custom fields.
 
 ## Arguments
 
-- **field_groups**: `array` ― the user's field groups.
-    - **id**: `string` ― the field group's id.
-    - **title**: `string` ― the field group's title.
-    - **description**: `string` ― the field group's description.
-    - **fields**: `array` ― the field group's fields.
+- **field_groups** `array` ― the user's field groups.
+    - **id** `string` ― the field group's id.
+    - **title** `string` ― the field group's title.
+    - **description** `string` ― the field group's description.
+    - **fields** `array` ― the field group's fields.
 
 ## Modify
 

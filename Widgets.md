@@ -2,9 +2,9 @@ WP Backstage can create new custom widgets with deeply integrated custom fields.
 
 ## Arguments
 
-- **title**: `string` ― the widget's title.
-- **description**: `string` ― the widget's description.
-- **fields**: `array` ― the widget's fields.
+- **title** `string` ― the widget's title.
+- **description** `string` ― the widget's description.
+- **fields** `array` ― the widget's fields.
 
 ## Add
 

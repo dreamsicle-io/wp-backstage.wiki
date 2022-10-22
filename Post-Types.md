@@ -2,7 +2,7 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
 
 ## Arguments
 
-- **menu_name** `string` ― The post type's menu name as displayed in the admin menu. If omitted, this will default to the `plural_name` argument.
+- **menu_name** `string` ― The post type's menu name as displayed in the admin menu. If omitted, this will default to the "plural_name" argument.
 - **singular_name** `string` ― The post type's singular name.
 - **description** `string` ― The post type's description.
 - **singular_base** `string` ― The singular post type's URL base.

@@ -166,7 +166,7 @@ When adding a new field type, there are a few things to consider in order to mak
 - Add a case for `{field_type}` referencing the `sanitize_{field_type}` method to the `WP_Backstage_Component::get_sanitize_callback()` method.
 - Add a case for `{field_type}` to format the value to the `WP_Backstage_Component::format_field_value()` method.
 - Add test examples to the `$all_fields` array in the `wp_backstage_init()` function in `examples/tests.php` file.
-- Add a case for `{field_type}` to the `setControlElementValue()` JS function in WP_Backstage::inline_nav_menu_item_customizer_script() method.
+- Add a case for `{field_type}` to the `setControlElementValue()` JS function in `WP_Backstage::inline_nav_menu_item_customizer_script()` method.
 - Add a case for `{field_type}` to the `initControlElementChangeHandler()` JS function in WP_Backstage::inline_nav_menu_item_customizer_script() method.
 - If necessary, add an `inline_{field_type}_style` method to the `WP_Backstage` class, and hook to `admin_print_styles`.
 - If necessary, add an `inline_{field_type}_script` method to the `WP_Backstage` class, and hook to `admin_print_footer_scripts`. This should attach functionality to the `window.wpBackstage.{fieldType}` object and should have at minimum an `init` and `initAll` method. These methods should then be triggered in the inline JS functions for all components in the `WP_Backstage` class.

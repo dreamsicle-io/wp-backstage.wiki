@@ -32,6 +32,10 @@ This method will produce more robust code, and offer better organization and com
 ```php
 class Theme_WP_Backstage {
 
+	public function __construct() {
+		// Construct reusable shared variables here.
+	}
+
 	public function init() {
 		add_action( 'after_setup_theme', array( $this, 'init_options' ), 10 );
 		add_action( 'after_setup_theme', array( $this, 'init_users' ), 10 );

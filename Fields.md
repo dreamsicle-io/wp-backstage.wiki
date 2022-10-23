@@ -396,5 +396,5 @@ array(
 ### Select Posts Arguments
 
 - **post_type** `string` ― The post type key to query for.
-- **post_status** `string | array` ― A single status or array of [post statuses](https://wordpress.org/support/article/post-status) to query for.
+- **post_status** `string | array` ― A single status or array of [post statuses](https://wordpress.org/support/article/post-status/#default-statuses) to query for.
 - **option_none_label** `bool` ― The label for the "empty" option.

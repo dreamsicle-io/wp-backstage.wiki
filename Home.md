@@ -85,6 +85,17 @@ if ( class_exists( 'WP_Backstage' ) ) {
 }
 ```
 
+## Component Configurations
+
+WP Backstage can add and modify several components in a WordPress site. Consult the following list for more information on each.
+
+- [Options](https://github.com/dreamsicle-io/wp-backstage/wiki/Options) ― Create options pages.
+- [Users](https://github.com/dreamsicle-io/wp-backstage/wiki/Users) ― Modify users.
+- [Post Types](https://github.com/dreamsicle-io/wp-backstage/wiki/Post-Types) ― Add and modify post types.
+- [Taxonomies](https://github.com/dreamsicle-io/wp-backstage/wiki/Taxonomies) ― Add and modify taxonomies.
+- [Nav Menu Items](https://github.com/dreamsicle-io/wp-backstage/wiki/Nav-Menu-Items) ― Modify nav menu items.
+- [Widgets](https://github.com/dreamsicle-io/wp-backstage/wiki/Widgets) ― Add widgets.
+
 ## Declare Theme Support
 
 A theme can declare support for WP Backstage. This provides a place to enable feature flags for the plugin. The first parameter must be set to `wp-backstage` while the second parameter is an array of arguments.

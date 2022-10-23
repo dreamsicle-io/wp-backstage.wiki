@@ -43,15 +43,15 @@ function wp_backstage_init() {
 					'context'     => 'normal',
 					'priority'    => 'high',
 					'fields'      => array(
-                        array(
-                            'type'        => 'text',
-                            'name'        => 'wp_backstage_text_field',
-                            'label'       => __( 'Text', 'wp_backstage_examples' ),
-                            'description' => __( 'Enter some text.', 'wp_backstage_examples' ),
-                            'has_column'  => true,
-                            'is_sortable' => true,
-                        ),
-                    ),
+						array(
+							'type'        => 'text',
+							'name'        => 'wp_backstage_text_field',
+							'label'       => __( 'Text', 'wp_backstage_examples' ),
+							'description' => __( 'Enter some text.', 'wp_backstage_examples' ),
+							'has_column'  => true,
+							'is_sortable' => true,
+						),
+					),
 				),
 			),
 		)

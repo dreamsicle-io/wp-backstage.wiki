@@ -61,6 +61,18 @@ function wp_backstage_init() {
 add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
 ```
 
+## Declare Theme Support
+
+A theme can declare support for WP Backstage. This provides a place to enable feature flags for the plugin. The first parameter must be set to `wp-backstage` while the second parameter is an array of arguments.
+
+```php
+add_theme_support( 'wp-backstage', array() );
+```
+
+### Theme Support Arguments
+
+- **tests-enabled** `bool` ― Whether the bundled test configuration is enabled or not.
+
 ## Plugin Dependencies
 
 This plugin currently requires that the [Gutenberg Editor](https://wordpress.org/gutenberg) be disabled. To accomplish this in the cleanest possible way, two plugins should be installed.

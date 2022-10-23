@@ -2,9 +2,13 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ## Getting Started
 
-### Initialize a configuration
+Setting up backstage is simple. This can be accomplished using a [function](#initialize-using-a-function), or a [class](#initialize-using-a-class). Using a function will offer the fastest set up. Using a class will offer more organization and robust code, but requires a building the class in a seperate file, and including/initializing it in the `functions.php` file. See examples of both below.
 
-Setting up backstage is simple. Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook.
+### Initialize using a function
+
+Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook. _This is the fastest way set up WP Backstage_.
+
+**theme/functions.php**
 
 ```php
 function wp_backstage_init() {
@@ -16,9 +20,69 @@ function wp_backstage_init() {
 add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
 ```
 
+### Initialize using a class
+
+Create a file at `theme/includes/class-theme-wp-backstage.php`, Then require the file and initialize the class on the `after_setup_theme` hook in the `functions.php` file of the theme. _This is the recommended way to set up WP Backstage_.
+
+This method will produce more robust code, and offer better organization and compartmentalization. The nature of class structure also provides access to a constructor that can be used to set up variables that can be reused across configurations (like reading settings, or loading posts/taxonomies and preparing them as options for enumerable fields like selects and radios). This also gives a clean place to attach to the plugin's filters and hooks to do things like modifying the output of a field's column, or hooking the rendering code for a widget or nav menu item.
+
+**theme/includes/class-theme-wp-backstage.php**
+
+```php
+class Theme_WP_Backstage {
+
+	public function init() {
+		add_action( 'after_setup_theme', array( $this, 'init_options' ), 10 );
+		add_action( 'after_setup_theme', array( $this, 'init_users' ), 10 );
+		add_action( 'after_setup_theme', array( $this, 'init_post_types' ), 10 );
+		add_action( 'after_setup_theme', array( $this, 'init_taxonomies' ), 10 );
+		add_action( 'after_setup_theme', array( $this, 'init_nav_menu_items' ), 10 );
+		add_action( 'after_setup_theme', array( $this, 'init_widgets' ), 10 );
+	}
+
+	public function init_options() {
+		// Place the options configurations here.
+	}
+
+	public function init_users() {
+		// Place the user configurations here.
+	}
+
+	public function init_post_types() {
+		// Place the post type configurations here.
+	}
+
+	public function init_taxonomies() {
+		// Place the taxonomy configurations here.
+	}
+
+	public function init_nav_menu_items() {
+		// Place the nav menu item configurations here.
+	}
+
+	public function init_widgets() {
+		// Place the widget configurations here.
+	}
+}
+```
+
+Require and initialize the class in the `functions.php` file. It is best practice to check if the plugin is available before requiring and initializing. The simplest and most reliable way to do so is to check if the `WP_Backstage` class exists in scope. Hook the initialization of the class to the `after_setup_theme` hook; but because the class will hook its methods to this hook as well (default is priority `10`), it is also best practice to hook the initialization of the class at priority `0`.
+
+**theme/functions.php**
+
+```php
+
+if ( class_exists( 'WP_Backstage' ) ) {
+	require get_template_directory() . '/includes/class-theme-wp-backstage.php';
+	add_action( 'after_setup_theme', array( new Theme_WP_Backstage(), 'init' ), 0 );
+}
+```
+
 ### Working Example
 
 See the following example of a working configuration. This example will create a custom post type with a single custom meta box containing a single text field. Ensure to prefix the function with the theme's prefix and replace all text domains with the theme's text domain. Once this is placed, visit "Settings -> Permalinks" in the WordPress admin dashboard and hit "Save" to flush the WordPress rewrite rules.
+
+**theme/functions.php**
 
 ```php
 function wp_backstage_init() {

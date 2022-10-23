@@ -2,6 +2,20 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ## Getting Started
 
+Setting up backstage is simple. Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme`.
+
+```php
+function wp_backstage_init() {
+
+	// Place backstage configuratons here.
+
+}
+
+add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
+```
+
+See the following example of a working configuration. This example will create a custom post type with a single custom meta box containing a single text field. Ensure to prefix the function with the theme's prefix and replace all text domains with the theme's text domain. Once this is placed, visit "Settings -> Permalinks" and hit save to flush the WordPress rewrite rules.
+
 ```php
 function wp_backstage_init() {
 
@@ -24,15 +38,16 @@ function wp_backstage_init() {
 					'description' => __( 'These extra meta fields control further details about the test post. <a href="#">Example Link</a>', 'wp_backstage_examples' ),
 					'context'     => 'normal',
 					'priority'    => 'high',
-					'fields'      => $all_fields,
-				),
-				array(
-					'id'          => 'wp_backstage_post_extras',
-					'title'       => __( 'Extras', 'wp_backstage_examples' ),
-					'description' => __( 'These extra meta fields control further details about the test post. <a href="#">Example Link</a>', 'wp_backstage_examples' ),
-					'context'     => 'side',
-					'priority'    => 'low',
-					'hidden'      => true,
+					'fields'      => array(
+                        array(
+                            'type'        => 'text',
+                            'name'        => 'wp_backstage_text_field',
+                            'label'       => __( 'Text', 'wp_backstage_examples' ),
+                            'description' => __( 'Enter some text.', 'wp_backstage_examples' ),
+                            'has_column'  => true,
+                            'is_sortable' => true,
+                        ),
+                    ),
 				),
 			),
 		)

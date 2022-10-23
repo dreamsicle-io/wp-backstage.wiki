@@ -373,3 +373,28 @@ array(
     'has_column'  => true,
 )
 ```
+
+## Select Posts
+
+Select a post of any post type.
+
+```php
+array(
+    'type'        => 'select_posts',
+    'name'        => 'wp_backstage_select_post_field',
+    'label'       => __( 'Post', 'wp_backstage_examples' ),
+    'description' => __( 'Please select a post.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'args'        => array(
+        'post_type'         => 'post',
+        'post_status'       => array( 'publish', 'draft', 'scheduled', 'private', 'pending', 'private', 'trash' ),
+        'option_none_label' => __( 'Select a post', 'wp_backstage_examples' ),
+    ),
+)
+```
+
+### Select Posts Arguments
+
+- **post_type** `string` ― The post type key to query for.
+- **post_status** `string | array` ― A single status or array of [post statuses](https://wordpress.org/support/article/post-status) to query for.
+- **option_none_label** `bool` ― The label for the "empty" option.

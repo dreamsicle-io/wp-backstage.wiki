@@ -4,7 +4,7 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ### Initialize a configuration
 
-Setting up backstage is simple. Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme`.
+Setting up backstage is simple. Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook.
 
 ```php
 function wp_backstage_init() {

@@ -17,6 +17,8 @@ WP Backstage can render several custom fields, all of which are available to all
 
 ## Text
 
+Write single line text.
+
 ```php
 array(
     'type'        => 'text',
@@ -28,7 +30,26 @@ array(
 )
 ```
 
+## Text Area
+
+Write multi-line text.
+
+```php
+array(
+    'type'        => 'textarea',
+    'name'        => 'wp_backstage_textarea_field',
+    'label'       => __( 'Textarea', 'wp_backstage_examples' ),
+    'description' => __( 'Please enter no more than 240 characters.', 'wp_backstage_examples' ),
+    'has_column'  => true,
+    'input_attrs' => array(
+        'maxlength' => 240,
+    ),
+)
+```
+
 ## URL
+
+Set a valid URL.
 
 ```php
 array(
@@ -42,6 +63,8 @@ array(
 
 ## Email
 
+Set a valid email address.
+
 ```php
 array(
     'type'        => 'email',
@@ -54,6 +77,8 @@ array(
 
 ## Telephone
 
+Set a telephone number or other alpha-numeric value.
+
 ```php
 array(
     'type'        => 'tel',
@@ -65,6 +90,8 @@ array(
 ```
 
 ## Number
+
+Set a numeric value with minimum, maxiumum and step constrictions.
 
 ```php
 array(
@@ -84,6 +111,8 @@ array(
 
 ## Checkbox
 
+Set a boolean value.
+
 ```php
 array(
     'type'        => 'checkbox',
@@ -95,22 +124,9 @@ array(
 )
 ```
 
-## Text Area
-
-```php
-array(
-    'type'        => 'textarea',
-    'name'        => 'wp_backstage_textarea_field',
-    'label'       => __( 'Textarea', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter no more than 240 characters.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'input_attrs' => array(
-        'maxlength' => 240,
-    ),
-)
-```
-
 ## Select
+
+Select a single value from a group of options.
 
 ```php
 array(
@@ -148,6 +164,8 @@ array(
 
 ## Radio
 
+Select a single value from a group of options.
+
 ```php
 array(
     'type'        => 'radio',
@@ -180,6 +198,8 @@ array(
 
 ## Checkbox Set
 
+Select multiple values from a group of options.
+
 ```php
 array(
     'type'        => 'checkbox_set',
@@ -211,6 +231,8 @@ array(
 
 ## Media
 
+Select attachments from all uploaded media, and upload new ones.
+
 ```php
 array(
     'type'        => 'media',
@@ -234,6 +256,8 @@ array(
 
 ## Date
 
+Set a formatted date with a date picker.
+
 ```php
 array(
     'type'        => 'date',
@@ -254,6 +278,8 @@ array(
 
 ## Time
 
+Set a formatted time with a time picker.
+
 ```php
 array(
     'type'        => 'time',
@@ -266,6 +292,8 @@ array(
 ```
 
 ## Color
+
+Set a formatted color with a color picker.
 
 ```php
 array(
@@ -288,6 +316,8 @@ array(
 
 ## Code
 
+Write code of multiple languages with syntax highlighting and linting.
+
 ```php
 array(
     'type'        => 'code',
@@ -306,6 +336,8 @@ array(
 - **mime** `string` ― The mime type that the code editor should use for syntax highlighting and linting. Common mime types include "text/html", "text/css", "text/javascript", etc.
 
 ## Editor
+
+Write rich content with a WordPress TinyMCE WYSIWYG Editor.
 
 ```php
 array(
@@ -329,6 +361,8 @@ array(
 - **kitchen_sink** `bool` ― Whether the editor has the second row of advanced controls or not.
 
 ## Address
+
+Set a formatted address with address lines, city, region, zip, and country.
 
 ```php
 array(

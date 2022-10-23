@@ -1,6 +1,6 @@
 ## Development Overview
 
-This plugin uses [Composer](https://getcomposer.org) to manage dependencies and development scripting, and [Git](https://git-scm.com) for version control. Several [Composer scripts](#development-commands) and Git hooks are included in order to make development easier. It is recommended to use [Microsoft Visual Studio Code (VSCode](https://code.visualstudio.com) as an IDE as there are also recommended plugins and settings that are bundled with this package that will allow for PHP Intellisense, live linting and live fixing of code when developing WP Backstage.
+This plugin uses [Composer](https://getcomposer.org) to manage dependencies and development scripting, and [Git](https://git-scm.com) for version control. Several [Composer scripts](#development-commands) and Git hooks are included in order to make development easier. It is recommended to use [Microsoft Visual Studio Code (VSCode)](https://code.visualstudio.com) as an IDE as there are also recommended plugins and settings that are bundled with this package that will allow for PHP Intellisense, live linting and live fixing of code when developing WP Backstage.
 
 ### Requirements
 

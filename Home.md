@@ -6,7 +6,7 @@ Setting up backstage is simple. This can be accomplished using a [function](#ini
 
 ### Initialize using a function
 
-Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook. _This is the fastest way set up WP Backstage_.
+_This is the fastest way set up WP Backstage_ ― Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook. It is best practice to check if the plugin is available before requiring and initializing. The simplest and most reliable way to do so is to check if the `WP_Backstage` class exists in scope.
 
 📁 **theme/functions.php**
 
@@ -23,7 +23,7 @@ if ( class_exists( 'WP_Backstage' ) ) {
 
 ### Initialize using a class
 
-Create a file at `theme/includes/class-theme-wp-backstage.php`, Then require the file and initialize the class on the `after_setup_theme` hook in the `functions.php` file of the theme. _This is the recommended way to set up WP Backstage_.
+_This is the recommended way to set up WP Backstage_ ― Create a file at `theme/includes/class-theme-wp-backstage.php`, Then require the file and initialize the class on the `after_setup_theme` hook in the `functions.php` file of the theme.
 
 This method will produce more robust code, and offer better organization and compartmentalization. The nature of class structure also provides access to a constructor that can be used to set up variables that can be reused across configurations (like reading settings, or loading posts/taxonomies and preparing them as options for enumerable fields like selects and radios). This also gives a clean place to attach to the plugin's filters and hooks to do things like modifying the output of a field's column, or hooking the rendering code for a widget or nav menu item.
 
@@ -78,8 +78,10 @@ Require and initialize the class in the `functions.php` file. It is best practic
 ```php
 
 if ( class_exists( 'WP_Backstage' ) ) {
+
 	require get_template_directory() . '/includes/class-theme-wp-backstage.php';
 	add_action( 'after_setup_theme', array( new Theme_WP_Backstage(), 'init' ), 0 );
+
 }
 ```
 

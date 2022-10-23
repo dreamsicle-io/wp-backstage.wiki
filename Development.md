@@ -162,6 +162,10 @@ When adding a new field type, there are a few things to consider in order to mak
 
 - Add a `render_{field_type}` method to the `WP_Backstage_Component` class.
 - Add a case for `{field_type}` using the `render_{field_type}` method to the `WP_Backstage_Component::render_field_by_type()` method.
+- Add a `$default_${field_type}_args` variable to the `WP_Backstage_Component` class if the field has extra arguments.
+- Add `{field_type}` to the `$non_regular_text_fields` array variable on the `WP_Backstage_Component` class if necessary.
+- Add `{field_type}` to the `$remove_label_for_fields` array variable on the `WP_Backstage_Component` class if necessary.
+- Add `{field_type}` to the `$textarea_control_fields` array variable on the `WP_Backstage_Component` class if necessary.
 - Add a `sanitize_{field_type}` method to the `WP_Backstage_Component` class.
 - Add a case for `{field_type}` using the `sanitize_{field_type}` method to the `WP_Backstage_Component::sanitize_field()` method.
 - Add a case for `{field_type}` referencing the `sanitize_{field_type}` method to the `WP_Backstage_Component::get_sanitize_callback()` method.

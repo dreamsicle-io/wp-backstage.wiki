@@ -7,6 +7,7 @@ This plugin uses [Composer](https://getcomposer.org) to manage dependencies and 
 - PHP `7.4+`
 - Git `2.29+`
 - Composer `2.4+`
+- WordPress `5.0+`
 
 ### Setting Up Development
 

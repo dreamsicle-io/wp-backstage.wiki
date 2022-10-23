@@ -11,13 +11,14 @@ Create a function in the `functions.php` file of the theme, and hook it to the `
 **theme/functions.php**
 
 ```php
-function wp_backstage_init() {
+if ( class_exists( 'WP_Backstage' ) ) {
 
-	// Place backstage configurations here.
+	function theme_wp_backstage_init() {
+		// Place the configurations here.
+	}
 
+	add_action( 'after_setup_theme', 'theme_wp_backstage_init', 10 );
 }
-
-add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
 ```
 
 ### Initialize using a class
@@ -76,53 +77,6 @@ if ( class_exists( 'WP_Backstage' ) ) {
 	require get_template_directory() . '/includes/class-theme-wp-backstage.php';
 	add_action( 'after_setup_theme', array( new Theme_WP_Backstage(), 'init' ), 0 );
 }
-```
-
-### Working Example
-
-See the following example of a working configuration. This example will create a custom post type with a single custom meta box containing a single text field. Ensure to prefix the function with the theme's prefix and replace all text domains with the theme's text domain. Once this is placed, visit "Settings -> Permalinks" in the WordPress admin dashboard and hit "Save" to flush the WordPress rewrite rules.
-
-**theme/functions.php**
-
-```php
-function wp_backstage_init() {
-
-	WP_Backstage_Post_Type::add(
-		'wp_backstage_post',
-		array(
-			'menu_name'     => __( 'Test Posts', 'wp_backstage_examples' ),
-			'singular_name' => __( 'Test Post', 'wp_backstage_examples' ),
-			'plural_name'   => __( 'Test Posts', 'wp_backstage_examples' ),
-			'description'   => __( 'This is a test non-hierarchical post type.', 'wp_backstage_examples' ),
-			'singular_base' => 'test-post',
-			'archive_base'  => 'test-posts',
-			'rest_base'     => 'test-posts',
-			'taxonomies'    => array( 'category', 'post_tag' ),
-			'glance_item'   => true,
-			'meta_boxes'    => array(
-				array(
-					'id'          => 'wp_backstage_post_fields',
-					'title'       => __( 'All Fields', 'wp_backstage_examples' ),
-					'description' => __( 'These extra meta fields control further details about the test post. <a href="#">Example Link</a>', 'wp_backstage_examples' ),
-					'context'     => 'normal',
-					'priority'    => 'high',
-					'fields'      => array(
-						array(
-							'type'        => 'text',
-							'name'        => 'wp_backstage_text_field',
-							'label'       => __( 'Text', 'wp_backstage_examples' ),
-							'description' => __( 'Enter some text.', 'wp_backstage_examples' ),
-							'has_column'  => true,
-							'is_sortable' => true,
-						),
-					),
-				),
-			),
-		)
-	);
-}
-
-add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
 ```
 
 ## Declare Theme Support

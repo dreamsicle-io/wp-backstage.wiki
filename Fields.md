@@ -1,4 +1,4 @@
-WP Backstage can render several custom fields, all of which are available to all components and can be managed using the same normalized API.
+WP Backstage can render several custom fields, all of which are available to all components and can be managed using the same normalized API. The field type will determine the UI that is rendered, the content in the column (if the component is tabled), and the sanitization that is used.
 
 ## Arguments
 

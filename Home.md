@@ -2,6 +2,8 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ## Getting Started
 
+### Initialize a configuration
+
 Setting up backstage is simple. Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme`.
 
 ```php
@@ -13,6 +15,8 @@ function wp_backstage_init() {
 
 add_action( 'after_setup_theme', 'wp_backstage_init', 10 );
 ```
+
+### Working Example
 
 See the following example of a working configuration. This example will create a custom post type with a single custom meta box containing a single text field. Ensure to prefix the function with the theme's prefix and replace all text domains with the theme's text domain. Once this is placed, visit "Settings -> Permalinks" in the WordPress admin dashboard and hit "Save" to flush the WordPress rewrite rules.
 

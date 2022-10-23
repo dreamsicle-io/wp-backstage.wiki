@@ -117,6 +117,7 @@ WP Backstage can render several field types in a WP Backstage component. Consult
 - [Code](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#code) ― Write code of multiple languages with syntax highlighting and linting.
 - [Editor](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#editor) ― Write rich content with a WordPress TinyMCE WYSIWYG Editor.
 - [Address](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#address) ― Set a formatted address with address lines, city, region, zip, and country.
+- [Select Posts](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#select-posts) ― Select a post of any post type.
 
 ## Declare Theme Support
 

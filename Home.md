@@ -9,7 +9,7 @@ Setting up backstage is simple. Create a function in the `functions.php` file of
 ```php
 function wp_backstage_init() {
 
-	// Place backstage configuratons here.
+	// Place backstage configurations here.
 
 }
 

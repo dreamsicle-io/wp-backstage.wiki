@@ -107,8 +107,8 @@ WP Backstage can render several field types in a WP Backstage component. Consult
 - [Telephone](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#telephone) ― Set a telephone number or other alpha-numeric value.
 - [Number](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#number) ― Set a numeric value with minimum, maxiumum and step constrictions.
 - [Checkbox](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#checkbox) ― Set a boolean value.
-- [Select](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#text) - Select a single value from a group of options.
-- [Radio](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#radio) - Select a single value from a group of options.
+- [Select](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#select) ― Select a single value from a group of options.
+- [Radio](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#radio) ― Select a single value from a group of options.
 - [Checkbox Set](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#checkbox-set) ― Select multiple values from a group of options.
 - [Media](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#media) ― Select attachments from all uploaded media, and upload new ones.
 - [Date](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#date) ― Set a formatted date with a date picker.

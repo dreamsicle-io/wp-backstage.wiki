@@ -4,6 +4,7 @@ Create standardized and deployable WordPress objects like post types with meta b
 
 ```php
 function wp_backstage_init() {
+
 	WP_Backstage_Post_Type::add(
 		'wp_backstage_post',
 		array(

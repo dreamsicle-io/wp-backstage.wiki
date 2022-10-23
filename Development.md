@@ -17,6 +17,16 @@ This plugin uses [Composer](https://getcomposer.org) to manage dependencies and 
 
 > **Note**: Though the plugin attempts to flush the WordPress rewrite rules on activation and deactivation, it is good practice to flush the rewrite rules manually by navigating to the permalink settings page at "Settings -> Permalinks" and clicking "Save".
 
+### Enabling Tests
+
+Tests can be enabled by declaring theme support for `wp-backstage` and setting `tests-enabled` to `true`. This will automatically enable all test configurations that come bundled with WP Backstage. Once this is added, navigate to "Settings -> Permalinks" and hit "Save" to flush the rewrite rules. It is good practice to flush the rewrite rules whenever you turn the tests on or off (or whenever any post type or taxonomy configuration changes).
+
+```php
+add_theme_support( 'wp-backstage', array(
+    'tests-enabled' => true,
+) );
+```
+
 ### Git Hooks
 
 The repository comes with a `pre-commit` hook, found in the root of the project, that runs a build and adds the output to the commit automatically. This means that the developer rarely, if ever, needs to run a build. The developer can just write, and commit, ensuring that the translation file and generated API reference will always be in sync with the committed code.

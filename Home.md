@@ -8,7 +8,7 @@ Setting up backstage is simple. This can be accomplished using a [function](#ini
 
 Create a function in the `functions.php` file of the theme, and hook it to the `after_setup_theme` hook. _This is the fastest way set up WP Backstage_.
 
-**theme/functions.php**
+📁 **theme/functions.php**
 
 ```php
 if ( class_exists( 'WP_Backstage' ) ) {
@@ -27,7 +27,7 @@ Create a file at `theme/includes/class-theme-wp-backstage.php`, Then require the
 
 This method will produce more robust code, and offer better organization and compartmentalization. The nature of class structure also provides access to a constructor that can be used to set up variables that can be reused across configurations (like reading settings, or loading posts/taxonomies and preparing them as options for enumerable fields like selects and radios). This also gives a clean place to attach to the plugin's filters and hooks to do things like modifying the output of a field's column, or hooking the rendering code for a widget or nav menu item.
 
-**theme/includes/class-theme-wp-backstage.php**
+📁 **theme/includes/class-theme-wp-backstage.php**
 
 ```php
 class Theme_WP_Backstage {
@@ -69,7 +69,7 @@ class Theme_WP_Backstage {
 
 Require and initialize the class in the `functions.php` file. It is best practice to check if the plugin is available before requiring and initializing. The simplest and most reliable way to do so is to check if the `WP_Backstage` class exists in scope. Hook the initialization of the class to the `after_setup_theme` hook; but because the class will hook its methods to this hook as well (default is priority `10`), it is also best practice to hook the initialization of the class at priority `0`.
 
-**theme/functions.php**
+📁 **theme/functions.php**
 
 ```php
 

@@ -96,6 +96,28 @@ WP Backstage can add and modify several components in a WordPress site. Consult 
 - [Nav Menu Items](https://github.com/dreamsicle-io/wp-backstage/wiki/Nav-Menu-Items) ― Modify nav menu items.
 - [Widgets](https://github.com/dreamsicle-io/wp-backstage/wiki/Widgets) ― Add widgets.
 
+## Field Configurations
+
+WP Backstage can render several field types in a WP Backstage component. Consult the following list for more information on each.
+
+- [Text](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#text) ― Write single line text.
+- [Text Area](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#text-area) ― Write multi-line text.
+- [URL](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#url) ― Set a valid URL.
+- [Email](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#email) ― Set a valid email address.
+- [Telephone](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#telephone) ― Set a telephone number or other alpha-numeric value.
+- [Number](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#number) ― Set a numeric value with minimum, maxiumum and step constrictions.
+- [Checkbox](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#checkbox) ― Set a boolean value.
+- [Select](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#text) - Select a single value from a group of options.
+- [Radio](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#radio) - Select a single value from a group of options.
+- [Checkbox Set](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#checkbox-set) ― Select multiple values from a group of options.
+- [Media](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#media) ― Select attachments from all uploaded media, and upload new ones.
+- [Date](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#date) ― Set a formatted date with a date picker.
+- [Time](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#time) ― Set a formatted time with a time picker.
+- [Color](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#color) ― Set a formatted color with a color picker.
+- [Code](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#code) ― Write code of multiple languages with syntax highlighting and linting.
+- [Editor](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#editor) ― Write rich content with a WordPress TinyMCE WYSIWYG Editor.
+- [Address](https://github.com/dreamsicle-io/wp-backstage/wiki/Fields#address) ― Set a formatted address with address lines, city, region, zip, and country.
+
 ## Declare Theme Support
 
 A theme can declare support for WP Backstage. This provides a place to enable feature flags for the plugin. The first parameter must be set to `wp-backstage` while the second parameter is an array of arguments.

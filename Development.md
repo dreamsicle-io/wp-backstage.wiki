@@ -173,11 +173,11 @@ When adding a new field type, there are a few things to consider in order to mak
 - Add a case for `{field_type}` to the `setControlElementValue()` JS function in `WP_Backstage::inline_nav_menu_item_customizer_script()` method.
 - Add a case for `{field_type}` to the `initControlElementChangeHandler()` JS function in `WP_Backstage::inline_nav_menu_item_customizer_script()` method.
 - If necessary, add an `inline_{field_type}_style` method to the `WP_Backstage` class, and hook to `admin_print_styles`.
-- If necessary, add an `inline_{field_type}_script` method to the `WP_Backstage` class, and hook to `admin_print_footer_scripts`. This should attach functionality to the `window.wpBackstage.{fieldType}` object and should have at minimum an `init` and `initAll` method. These methods should then be triggered in the inline JS functions for all components in the `WP_Backstage` class.
+- If necessary, add an `inline_{field_type}_script` method to the `WP_Backstage` class, and hook to `admin_print_footer_scripts`. This should attach functionality to the `window.wpBackstage.{fieldType}` object and should have at minimum an `init` and `initAll` method. These methods should then be triggered in the inline JS functions for all components in the `WP_Backstage` class. See [Field JavaScript](#field-javascript) for boilerplate code.
 - Add test examples to the `$all_fields` array in the `wp_backstage_init()` function in `examples/tests.php` file.
 - Add documentation to the Fields Wiki.
 
-Field JavaScript
+### Field JavaScript
 
 ```html
 <script 
@@ -232,4 +232,5 @@ type="text/javascript">
 </script>
 ```
 
-> **Note**: Replace `{field_type}` with the field type in snake case. Replace `{fieldType}` with the field type in camel case. Replace {field-type} with the the field type in param case.
+> **Note**: Replace `{field_type}` with the field type in snake case. Replace `{fieldType}` with the field type in camel case. Replace `{field-type}` with the the field type in param case.
+

@@ -176,3 +176,60 @@ When adding a new field type, there are a few things to consider in order to mak
 - If necessary, add an `inline_{field_type}_script` method to the `WP_Backstage` class, and hook to `admin_print_footer_scripts`. This should attach functionality to the `window.wpBackstage.{fieldType}` object and should have at minimum an `init` and `initAll` method. These methods should then be triggered in the inline JS functions for all components in the `WP_Backstage` class.
 - Add test examples to the `$all_fields` array in the `wp_backstage_init()` function in `examples/tests.php` file.
 - Add documentation to the Fields Wiki.
+
+Field JavaScript
+
+```html
+<script 
+id="wp_backstage_{field_type}_script"
+type="text/javascript">
+
+    (function($) {
+
+        function init(field = null) {
+            const fieldId = field.getAttribute('data-field-id');
+            const select = field.querySelector('#' + fieldId);
+
+            // Initialize the field.
+        }
+
+        function destroy(field = null) {
+            const fieldId = field.getAttribute('data-field-id');
+            const select = field.querySelector('#' + fieldId);
+            
+            // Destroy the field.
+        }
+
+        function initAll(container = null) {
+            container = container || document;
+            const fields = container.querySelectorAll('.wp-backstage-field--type-{field-type}');
+            if (fields && (fields.length > 0)) {
+                for (var i = 0; i < fields.length; i++) {
+                    init(fields[i]);
+                }
+            }
+        }
+
+        function destroyAll(container = null) {
+            container = container || document;
+            const fields = container.querySelectorAll('.wp-backstage-field--type-{field-type}');
+            if (fields && (fields.length > 0)) {
+                for (var i = 0; i < fields.length; i++) {
+                    destroy(fields[i]);
+                }
+            }
+        }
+
+        window.wpBackstage.{fieldType} = Object.assign(window.wpBackstage.{fieldType}, {
+            initAll: initAll,
+            init: init,
+            destroyAll: destroyAll,
+            destroy: destroy,
+        });
+
+    })(jQuery);
+
+</script>
+```
+
+> **Note**: Replace `{field_type}` with the field type in snake case. Replace `{fieldType}` with the field type in camel case. Replace {field-type} with the the field type in param case.

@@ -1,5 +1,26 @@
 Create standardized and deployable WordPress objects like post types with meta boxes and custom fields, taxonomy terms with custom fields, options pages with custom fields and widgets with custom fields; and extend existing WordPress objects like pages, posts, attachments, categories, tags, users and nav menu items.
 
+## Installation
+
+This plugin is not hosted on the WordPress plugin directory, so it will have to be installed as a zip file through the WordPress admin dashboard under the plugins tab.
+
+### Get the latest version of the zip file
+
+1. Visit the plugin's [GitHub repository](https://github.com/dreamsicle-io/wp-backstage).
+2. Find the [latest release](https://github.com/dreamsicle-io/wp-backstage/releases).
+3. Download the artifact labeled `wp-backstage.zip`.
+
+### Install through the WordPress admin dashboard
+
+1. From the sidebar navigation, Visit `Plugins → Add New`.
+2. Click the `Upload Plugin` button to expose the file uploader.
+3. Click `Choose File` to open the operating system's file browser.
+4. Find and select the `wp-backstage.zip` file that was downloaded earlier.
+5. Click `Install now`
+6. The resulting page will behave differently depending on whether the plugin is being updated, or installed for the first time.
+	- **Install:** Upon successful upload, click `Activate Plugin` to activate the plugin.
+	- **Update:** Upon successful upload, click `Replace current with updated`. Then, upon successful update, click `Activate Plugin` if the plugin is not already active.
+
 ## Getting Started
 
 Setting up backstage is simple. This can be accomplished using a [function](#initialize-using-a-function), or a [class](#initialize-using-a-class). Using a function will offer the fastest set up. Using a class will offer more organization and robust code, but requires a building the class in a seperate file, and including/initializing it in the `functions.php` file. See examples of both below.

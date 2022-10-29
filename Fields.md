@@ -2,12 +2,13 @@ WP Backstage can render several custom fields, all of which are available to all
 
 ## Arguments
 
-- **type** `text | textarea | url | email | tel | number | checkbox | checkbox_set | radio | select | media | date | time | color | address | code | editor` ― The field's type. This will determine how the field is rendered in the form, how the value is displayed in the column, and how the value is sanitized.
+- **type** `text | textarea | url | email | tel | number | checkbox | checkbox_set | radio | select | select_posts | select_users | media | date | time | color | address | code | editor` ― The field's type. This will determine how the field is rendered in the form, how the value is displayed in the column, and how the value is sanitized.
 - **name** `string` ― The field's name. This will be used as the the field's identifier, key and input name.
 - **label** `string` ― The field's label.
 - **description** `string` ― The field's description.
 - **has_column** `bool` ― Whether the field has a column or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
 - **is_sortable** `bool` ― Whether the field's column is sortable or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
+- **is_filterable** `bool` ― Whether the field renders a table filter or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users. This only applies to field types of "select", "radio", "select_posts", and "select_users".
 - **options** `array` ― An array of options. This only applies to enumerated field types such as "select", "radio", and "checkbox_set".
     - **value** `string` ― The option's value.
     - **label** `string` ― The option's label.
@@ -130,13 +131,14 @@ Select a single value from a group of options.
 
 ```php
 array(
-    'type'        => 'select',
-    'name'        => 'wp_backstage_select_field',
-    'label'       => __( 'Select', 'wp_backstage_examples' ),
-    'description' => __( 'Please select an option.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
-    'options'     => array(
+    'type'          => 'select',
+    'name'          => 'wp_backstage_select_field',
+    'label'         => __( 'Select', 'wp_backstage_examples' ),
+    'description'   => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'has_column'    => true,
+    'is_sortable'   => true,
+    'is_filterable' => true,
+    'options'       => array(
         array(
             'value' => '',
             'label' => __( '― Select an Option ―', 'wp_backstage_examples' ),
@@ -168,13 +170,14 @@ Select a single value from a group of options.
 
 ```php
 array(
-    'type'        => 'radio',
-    'name'        => 'wp_backstage_radio_field',
-    'label'       => __( 'Radio', 'wp_backstage_examples' ),
-    'description' => __( 'Please select an option.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
-    'options'     => array(
+    'type'          => 'radio',
+    'name'          => 'wp_backstage_radio_field',
+    'label'         => __( 'Radio', 'wp_backstage_examples' ),
+    'description'   => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'has_column'    => true,
+    'is_sortable'   => true,
+    'is_filterable' => true,
+    'options'       => array(
         array(
             'value' => 'option_1',
             'label' => __( 'Option 1', 'wp_backstage_examples' ),
@@ -380,21 +383,47 @@ Select a post of any post type.
 
 ```php
 array(
-    'type'        => 'select_posts',
-    'name'        => 'wp_backstage_select_post_field',
-    'label'       => __( 'Post', 'wp_backstage_examples' ),
-    'description' => __( 'Please select a post.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'args'        => array(
-        'post_type'         => 'post',
-        'post_status'       => array( 'publish', 'draft', 'scheduled', 'private', 'pending', 'private', 'trash' ),
+    'type'          => 'select_posts',
+    'name'          => 'wp_backstage_select_post_field',
+    'label'         => __( 'Post', 'wp_backstage_examples' ),
+    'description'   => __( 'Please select a post.', 'wp_backstage_examples' ),
+    'has_column'    => true,
+    'is_filterable' => true,
+    'args'          => array(
         'option_none_label' => __( 'Select a post', 'wp_backstage_examples' ),
+        'query'             => array(
+            'post_type'   => 'post',
+            'post_status' => array( 'publish', 'draft', 'scheduled', 'private', 'pending', 'private', 'trash' ),
+        ),
     ),
 )
 ```
 
 ### Select Posts Arguments
 
-- **post_type** `string` ― The post type key to query for.
-- **post_status** `string | array` ― A single status or array of [post statuses](https://wordpress.org/support/article/post-status/#default-statuses) to query for.
+- **query** `array` ― An array of [get_posts()](https://developer.wordpress.org/reference/functions/get_posts) arguments.
+- **option_none_label** `bool` ― The label for the "empty" option.
+
+## Select Users
+
+Select a post of any post type.
+
+```php
+array(
+    'type'          => 'select_users',
+    'name'          => 'wp_backstage_select_users_field',
+    'label'         => __( 'User', 'wp_backstage_examples' ),
+    'description'   => __( 'Please select a user.', 'wp_backstage_examples' ),
+    'has_column'    => true,
+    'is_filterable' => true,
+    'args'          => array(
+        'option_none_label' => __( 'Select a user', 'wp_backstage_examples' ),
+        'query'             => array(),
+    ),
+)
+```
+
+### Select Users Arguments
+
+- **query** `array` ― An array of [get_users()](https://developer.wordpress.org/reference/functions/get_users) arguments.
 - **option_none_label** `bool` ― The label for the "empty" option.

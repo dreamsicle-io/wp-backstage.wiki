@@ -3,6 +3,7 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
 ## Arguments
 
 - **singular_name** `string` ― The post type's singular name.
+- **plural_name** `string` ― The post type's plural name.
 - **thumbnail_label** `string` ― The post type's thumbnail (or featured image) label.
 - **description** `string` ― The post type's description.
 - **menu_name** `string` ― The post type's menu name as displayed in the admin menu. If omitted, this will default to the "plural_name" argument.

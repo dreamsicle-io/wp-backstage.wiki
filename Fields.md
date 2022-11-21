@@ -24,12 +24,15 @@ Write single line text.
 
 ```php
 array(
-    'type'        => 'text',
-    'name'        => 'wp_backstage_text_field',
-    'label'       => __( 'Text', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter some text.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
+    'type'         => 'text',
+    'name'         => 'wp_backstage_text_field',
+    'label'        => __( 'Text', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'is_sortable'  => true,
+    'is_sortable'  => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -39,12 +42,14 @@ Write multi-line text.
 
 ```php
 array(
-    'type'        => 'textarea',
-    'name'        => 'wp_backstage_textarea_field',
-    'label'       => __( 'Textarea', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter no more than 240 characters.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'input_attrs' => array(
+    'type'         => 'textarea',
+    'name'         => 'wp_backstage_textarea_field',
+    'label'        => __( 'Textarea', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'input_attrs'  => array(
         'maxlength' => 240,
     ),
 )
@@ -56,11 +61,13 @@ Set a valid URL.
 
 ```php
 array(
-    'type'        => 'url',
-    'name'        => 'wp_backstage_url_field',
-    'label'       => __( 'URL', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter a valid URL.', 'wp_backstage_examples' ),
-    'has_column'  => true,
+    'type'         => 'url',
+    'name'         => 'wp_backstage_url_field',
+    'label'        => __( 'URL', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -70,11 +77,13 @@ Set a valid email address.
 
 ```php
 array(
-    'type'        => 'email',
-    'name'        => 'wp_backstage_email_field',
-    'label'       => __( 'Email', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter a valid Email.', 'wp_backstage_examples' ),
-    'has_column'  => true,
+    'type'         => 'email',
+    'name'         => 'wp_backstage_email_field',
+    'label'        => __( 'Email', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -84,11 +93,13 @@ Set a telephone number or other alpha-numeric value.
 
 ```php
 array(
-    'type'        => 'tel',
-    'name'        => 'wp_backstage_phone_field',
-    'label'       => __( 'Phone', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter a phone number.', 'wp_backstage_examples' ),
-    'has_column'  => true,
+    'type'         => 'tel',
+    'name'         => 'wp_backstage_phone_field',
+    'label'        => __( 'Phone', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -98,13 +109,15 @@ Set a numeric value with minimum, maxiumum and step constrictions.
 
 ```php
 array(
-    'type'        => 'number',
-    'name'        => 'wp_backstage_number_field',
-    'label'       => __( 'Number', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter a number from 0-100.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
-    'input_attrs' => array(
+    'type'         => 'number',
+    'name'         => 'wp_backstage_number_field',
+    'label'        => __( 'Number', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'is_sortable'  => true,
+    'show_in_rest' => true,
+    'input_attrs'  => array(
         'min'  => 0,
         'max'  => 100,
         'step' => 1,
@@ -118,12 +131,14 @@ Set a boolean value.
 
 ```php
 array(
-    'type'        => 'checkbox',
-    'name'        => 'wp_backstage_checkbox_field',
-    'label'       => __( 'Checkbox', 'wp_backstage_examples' ),
-    'description' => __( 'Toggle the checkbox.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
+    'type'         => 'checkbox',
+    'name'         => 'wp_backstage_checkbox_field',
+    'label'        => __( 'Checkbox', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'is_sortable'  => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -136,10 +151,12 @@ array(
     'type'          => 'select',
     'name'          => 'wp_backstage_select_field',
     'label'         => __( 'Select', 'wp_backstage_examples' ),
-    'description'   => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'description'   => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'          => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
     'has_column'    => true,
     'is_sortable'   => true,
     'is_filterable' => true,
+    'show_in_rest'  => true,
     'options'       => array(
         array(
             'value' => '',
@@ -175,10 +192,12 @@ array(
     'type'          => 'radio',
     'name'          => 'wp_backstage_radio_field',
     'label'         => __( 'Radio', 'wp_backstage_examples' ),
-    'description'   => __( 'Please select an option.', 'wp_backstage_examples' ),
+    'description'   => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'          => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
     'has_column'    => true,
     'is_sortable'   => true,
     'is_filterable' => true,
+    'show_in_rest'  => true,
     'options'       => array(
         array(
             'value' => 'option_1',
@@ -207,12 +226,14 @@ Select multiple values from a group of options.
 
 ```php
 array(
-    'type'        => 'checkbox_set',
-    'name'        => 'wp_backstage_checkbox_set_field',
-    'label'       => __( 'Checkbox Set', 'wp_backstage_examples' ),
-    'description' => __( 'Please select all that apply.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'options'     => array(
+    'type'         => 'checkbox_set',
+    'name'         => 'wp_backstage_checkbox_set_field',
+    'label'        => __( 'Checkbox Set', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'options'      => array(
         array(
             'value' => 'option_1',
             'label' => __( 'Option 1', 'wp_backstage_examples' ),
@@ -240,12 +261,14 @@ Select attachments from all uploaded media, and upload new ones.
 
 ```php
 array(
-    'type'        => 'media',
-    'name'        => 'wp_backstage_gallery_field',
-    'label'       => __( 'Gallery', 'wp_backstage_examples' ),
-    'description' => __( 'Please select or upload multiple images.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'args'        => array(
+    'type'         => 'media',
+    'name'         => 'wp_backstage_gallery_field',
+    'label'        => __( 'Gallery', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'args'         => array(
         'type'     => 'image',
         'multiple' => true,
         'attach'   => true,
@@ -265,13 +288,15 @@ Set a formatted date with a date picker.
 
 ```php
 array(
-    'type'        => 'date',
-    'name'        => 'wp_backstage_datepicker_field',
-    'label'       => __( 'Date', 'wp_backstage_examples' ),
-    'description' => __( 'Please select a date.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
-    'args'        => array(
+    'type'         => 'date',
+    'name'         => 'wp_backstage_datepicker_field',
+    'label'        => __( 'Date', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'is_sortable'  => true,
+    'show_in_rest' => true,
+    'args'         => array(
         'format' => 'yy-mm-dd',
     ),
 )
@@ -287,12 +312,14 @@ Set a formatted time with a time picker.
 
 ```php
 array(
-    'type'        => 'time',
-    'name'        => 'wp_backstage_time_field',
-    'label'       => __( 'Time', 'wp_backstage_examples' ),
-    'description' => __( 'Please set a time.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'is_sortable' => true,
+    'type'         => 'time',
+    'name'         => 'wp_backstage_time_field',
+    'label'        => __( 'Time', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'is_sortable'  => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -302,12 +329,14 @@ Set a formatted color with a color picker.
 
 ```php
 array(
-    'type'        => 'color',
-    'name'        => 'wp_backstage_color_field',
-    'label'       => __( 'Color', 'wp_backstage_examples' ),
-    'description' => __( 'Please select a color.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'args'        => array(
+    'type'         => 'color',
+    'name'         => 'wp_backstage_color_field',
+    'label'        => __( 'Color', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'args'         => array(
         'palettes' => array( '#ffffff', '#000000', '#67b0ff', '#ff9900' ),
         'mode'     => 'hsv',
     ),
@@ -325,12 +354,14 @@ Write code of multiple languages with syntax highlighting and linting.
 
 ```php
 array(
-    'type'        => 'code',
-    'name'        => 'wp_backstage_html_field',
-    'label'       => __( 'Code (CSS)', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter some code.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'args'        => array(
+    'type'         => 'code',
+    'name'         => 'wp_backstage_html_field',
+    'label'        => __( 'Code (CSS)', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'args'         => array(
         'mime' => 'text/html',
     ),
 )
@@ -346,12 +377,14 @@ Write rich content with a WordPress TinyMCE WYSIWYG Editor.
 
 ```php
 array(
-    'type'        => 'editor',
-    'name'        => 'wp_backstage_editor_field',
-    'label'       => __( 'Editor', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter some content.', 'wp_backstage_examples' ),
-    'has_column'  => true,
-    'args'        => array(
+    'type'         => 'editor',
+    'name'         => 'wp_backstage_editor_field',
+    'label'        => __( 'Editor', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
+    'args'         => array(
         'media_buttons' => true,
         'format_select' => true,
         'kitchen_sink'  => true,
@@ -371,11 +404,13 @@ Set a formatted address with address lines, city, region, zip, and country.
 
 ```php
 array(
-    'type'        => 'address',
-    'name'        => 'wp_backstage_address_field',
-    'label'       => __( 'Address', 'wp_backstage_examples' ),
-    'description' => __( 'Please enter an address.', 'wp_backstage_examples' ),
-    'has_column'  => true,
+    'type'         => 'address',
+    'name'         => 'wp_backstage_address_field',
+    'label'        => __( 'Address', 'wp_backstage_examples' ),
+    'description'  => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'         => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
+    'has_column'   => true,
+    'show_in_rest' => true,
 )
 ```
 
@@ -388,9 +423,11 @@ array(
     'type'          => 'select_posts',
     'name'          => 'wp_backstage_select_post_field',
     'label'         => __( 'Post', 'wp_backstage_examples' ),
-    'description'   => __( 'Please select a post.', 'wp_backstage_examples' ),
+    'description'   => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'          => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
     'has_column'    => true,
     'is_filterable' => true,
+    'show_in_rest'  => true,
     'args'          => array(
         'option_none_label' => __( 'Select a post', 'wp_backstage_examples' ),
         'query'             => array(
@@ -415,9 +452,11 @@ array(
     'type'          => 'select_users',
     'name'          => 'wp_backstage_select_users_field',
     'label'         => __( 'User', 'wp_backstage_examples' ),
-    'description'   => __( 'Please select a user.', 'wp_backstage_examples' ),
+    'description'   => __( 'This is the description for this field.', 'wp_backstage_examples' ),
+    'help'          => __( 'This is the help tab content for this field.', 'wp_backstage_examples' ),
     'has_column'    => true,
     'is_filterable' => true,
+    'show_in_rest'  => true,
     'args'          => array(
         'option_none_label' => __( 'Select a user', 'wp_backstage_examples' ),
         'query'             => array(),

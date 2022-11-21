@@ -6,6 +6,7 @@ WP Backstage can render several custom fields, all of which are available to all
 - **name** `string` ― The field's name. This will be used as the the field's identifier, key and input name.
 - **label** `string` ― The field's label.
 - **description** `string` ― The field's description.
+- **help** `string` ― The field's help tab content.
 - **has_column** `bool` ― Whether the field has a column or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
 - **is_sortable** `bool` ― Whether the field's column is sortable or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users.
 - **is_filterable** `bool` ― Whether the field renders a table filter or not. This will only be used in components with tabled layouts, such as post types, taxonomies, and users. This only applies to field types of "select", "radio", "select_posts", and "select_users".
@@ -13,6 +14,7 @@ WP Backstage can render several custom fields, all of which are available to all
     - **value** `string` ― The option's value.
     - **label** `string` ― The option's label.
     - **disabled** `bool` ― Whether the option is disabled or not.
+- **show_in_rest** ― Allows for the fields value to be integrated into the REST API for supported components like post type, taxonomy, and user.
 - **input_attrs** `array` ― An array of "name: string => value: mixed" pairs that will be applied to the form input itself.
 - **args** `array` ― An array of "key: string => value: mixed" pairs that will be used as the extra arguments for the field that control more advanced functionality. The accepted arguments are different for each field type.
 

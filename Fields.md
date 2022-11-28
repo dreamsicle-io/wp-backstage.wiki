@@ -18,7 +18,7 @@ WP Backstage can render several custom fields, all of which are available to all
 - **input_attrs** `array` ― An array of "name: string => value: mixed" pairs that will be applied to the form input itself.
 - **args** `array` ― An array of "key: string => value: mixed" pairs that will be used as the extra arguments for the field that control more advanced functionality. The accepted arguments are different for each field type.
 
-## Text
+## Text `text`
 
 Write single line text.
 
@@ -36,7 +36,7 @@ array(
 )
 ```
 
-## Text Area
+## Text Area `textarea`
 
 Write multi-line text.
 
@@ -55,7 +55,7 @@ array(
 )
 ```
 
-## URL
+## URL `url`
 
 Set a valid URL.
 

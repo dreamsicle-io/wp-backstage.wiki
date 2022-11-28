@@ -155,6 +155,12 @@ add_theme_support( 'wp-backstage', array() );
 
 ## Plugin Dependencies
 
+**As of 3.7.0**
+
+No plugin dependencies are required.
+
+**Before of 3.7.0**
+
 This plugin currently requires that the [Gutenberg Editor](https://wordpress.org/gutenberg) be disabled. To accomplish this in the cleanest possible way, two plugins should be installed.
 
 - [Classic Editor](https://wordpress.org/plugins/classic-editor) by [WordPress Contributors](https://profiles.wordpress.org/wordpressdotorg)

@@ -37,7 +37,7 @@ add_action( 'wp_backstage_widget_output_wp_backstage_widget', 'wp_backstage_widg
 
 ## Enabling the Classic Widgets Experience
 
-In WordPress 5.8+, the Block Editor (Gutenberg) is now used to manage widgets. Since WP Backstage version 3.7.0, the widget component is supported in this new experience. It is possible to return to the classic widgets experience either using a filter, or by installing the official Classic Widgets plugin.
+In WordPress 5.8+, the Block Editor (Gutenberg) is now used to manage widgets. Since [WP Backstage v3.7.0](https://github.com/dreamsicle-io/wp-backstage/releases/tag/3.7.0), the widget component is supported in this new experience. It is possible to return to the classic widgets experience either using a filter, or by installing the official Classic Widgets plugin.
 
 ### Using a Filter
 

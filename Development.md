@@ -188,14 +188,14 @@ type="text/javascript">
 
         function init(field = null) {
             const fieldId = field.getAttribute('data-field-id');
-            const select = field.querySelector('#' + fieldId);
+            const input = field.querySelector('#' + fieldId);
 
             // Initialize the field.
         }
 
         function destroy(field = null) {
             const fieldId = field.getAttribute('data-field-id');
-            const select = field.querySelector('#' + fieldId);
+            const input = field.querySelector('#' + fieldId);
             
             // Destroy the field.
         }

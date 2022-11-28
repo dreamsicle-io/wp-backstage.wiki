@@ -34,3 +34,17 @@ add_action( 'wp_backstage_widget_output_wp_backstage_widget', 'wp_backstage_widg
 **Parameters**:
 - **$args** `array` ― An array of the widget's arguments.
 - **$instance** `array` ― An array of the saved widget instance settings.
+
+## Enabling the Classic Widgets Experience
+
+In WordPress 5.8+, the Block Editor (Gutenberg) is now used to manage widgets. Since WP Backstage version 3.7.0, the widget component is supported in this new experience. It is possible to return to the classic widgets experience either using a filter, or by installing the official Classic Widgets plugin.
+
+### Using a Filter
+
+```php
+add_filter( 'use_widgets_block_editor', '__return_false', 10 );
+```
+
+### Using a Plugin
+
+- [Classic Widgets](https://wordpress.org/plugins/classic-widgets) by [WordPress Contributors](https://profiles.wordpress.org/wordpressdotorg)

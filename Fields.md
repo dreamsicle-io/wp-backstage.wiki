@@ -14,7 +14,7 @@ WP Backstage can render several custom fields, all of which are available to all
     - **value** `string` ― The option's value.
     - **label** `string` ― The option's label.
     - **disabled** `bool` ― Whether the option is disabled or not.
-- **show_in_rest** ― Allows for the fields value to be integrated into the REST API for supported components like post type, taxonomy, and user.
+- **show_in_rest** `bool` ― Allows for the fields value to be integrated into the REST API for supported components like post type, taxonomy, and user.
 - **input_attrs** `array` ― An array of "name: string => value: mixed" pairs that will be applied to the form input itself.
 - **args** `array` ― An array of "key: string => value: mixed" pairs that will be used as the extra arguments for the field that control more advanced functionality. The accepted arguments are different for each field type.
 

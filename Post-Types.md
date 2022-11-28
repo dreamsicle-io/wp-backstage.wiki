@@ -65,6 +65,7 @@ WP_Backstage_Post_Type::add(
 		'revisions',
 		'custom-fields',
 		'page-attributes',
+		'post-formats',
 	),
         'meta_boxes'    => array(
             array(

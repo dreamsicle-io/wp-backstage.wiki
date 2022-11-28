@@ -18,3 +18,19 @@ WP_Backstage_Widget::add(
     )
 );
 ```
+
+## Render Widget Content
+
+Rendering the widget is done by attaching a function to the dynamic `wp_backstage_widget_output_{widget}` action. Given a widget with the slug `wp_backstage_widget`, this hook would be `wp_backstage_widget_output_wp_backstage_widget`. This function 
+
+```php
+function wp_backstage_widget_render( $args = array(), $instance = array() ) { ?>
+	<textarea readonly><?php print_r( $instance ); ?></textarea>
+<?php }
+
+add_action( 'wp_backstage_widget_output_wp_backstage_widget', 'wp_backstage_widget_render', 10, 2 );
+```
+
+**Parameters**:
+- **$args** `array` ― An array of the widget's arguments.
+- **$instance** `array` ― An array of the saved widget instance settings.

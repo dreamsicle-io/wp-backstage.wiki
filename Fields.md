@@ -2,7 +2,7 @@ WP Backstage can render several custom fields, all of which are available to all
 
 ## Arguments
 
-- **type** `text | textarea | url | email | tel | number | checkbox | checkbox_set | radio | select | select_posts | select_users | media | date | time | color | address | code | editor` ― The field's type. This will determine how the field is rendered in the form, how the value is displayed in the column, and how the value is sanitized.
+- **type** `string` ― The field's type. This will determine how the field is rendered in the form, how the value is displayed in the column, and how the value is sanitized.
 - **name** `string` ― The field's name. This will be used as the the field's identifier, key and input name.
 - **label** `string` ― The field's label.
 - **description** `string` ― The field's description.
@@ -18,7 +18,7 @@ WP Backstage can render several custom fields, all of which are available to all
 - **input_attrs** `array` ― An array of "name: string => value: mixed" pairs that will be applied to the form input itself.
 - **args** `array` ― An array of "key: string => value: mixed" pairs that will be used as the extra arguments for the field that control more advanced functionality. The accepted arguments are different for each field type.
 
-## Text `text`
+## Text
 
 Write single line text.
 

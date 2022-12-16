@@ -36,7 +36,7 @@ array(
 )
 ```
 
-## Text Area `textarea`
+## Text Area
 
 Write multi-line text.
 
@@ -55,7 +55,7 @@ array(
 )
 ```
 
-## URL `url`
+## URL
 
 Set a valid URL.
 

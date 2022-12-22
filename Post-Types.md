@@ -27,7 +27,7 @@ WP Backstage can create new custom post types with deeply integrated custom fiel
     - **trackbacks** ― The native trackback and ping functionality. If both "comments" and "trackbacks" are omitted, the "Discussion" meta box will be excluded from the add/edit post type screens.
     - **revisions** ― The native revision functionality and "Revisions" meta box on the add/edit post type screens.
     - **page-attributes** ― The "Page Attributes" meta box on the add/edit post type screens. This includes the "Order" field, and on hierarchical post types, the "Parent" field.
-    - **custom-fields** ― The "Custom Fields" meta box. This is not to be confused with WP Backstage's custom fields. Warning: editing custom fields added with this plugin through the "Custom Fields" meta box may have adverse effects, as these posted values will not run through WP Backstage's sanitization and other required functionality. To exclude any field from this meta box, prefix the field "name" with an underscore (_).
+    - **custom-fields** ― The "Custom Fields" meta box. This is not to be confused with WP Backstage's custom fields. Warning: editing custom fields added with this plugin through the "Custom Fields" meta box may have adverse effects, as these posted values will not run through WP Backstage's sanitization and other required functionality. To exclude any field from this meta box, prefix the field "name" with an underscore (_). This must be included in the support list for the post type's fields to be available via the REST API.
 - **meta_boxes** `array` ― An array of meta box arguments.
     - **id** `string` ― The meta box's ID.
     - **title** `string` ― The meta box's title.

@@ -26,7 +26,7 @@ WP_Backstage_Taxonomy::add(
         'hierarchical'  => true,
         'with_front'    => false,
         'archive_base'  => 'test-category',
-        'rest_base'     => 'test-tag',
+        'rest_base'     => 'test-category',
         'post_types'    => array( 'wp_backstage_page', 'wp_backstage_post' ),
         'fields'        => array(),
     )
